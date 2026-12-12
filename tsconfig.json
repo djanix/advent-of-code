@@ -1,6 +1,7 @@
 {
   "compilerOptions": {
-    "module": "system",
+    "module": "NodeNext",
     "target": "esnext",
+    "types": ["node"]
   }
 }
